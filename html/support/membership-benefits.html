@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <title>슈마커</title>
+
+  <!-- Library -->
+  <link rel="stylesheet" href="../../assets/css/swiper-bundle.min.css">
+  
+  <link rel="stylesheet" href="../../assets/css/style.min.css">
+  <!-- Style Add -->
+  <link rel="stylesheet" href="../../assets/css/style-add.css">
+</head>
+<body>
+  <div id="wrap">
+
+    <!-- Header -->
+    <header id="header" class="header"></header>
+
+    <!-- Content -->
+    <main class="container page-brand-sub membership-benefits">
+      <!-- 브랜드 비주얼 -->
+      <section class="membership-benefits-visual" style="background-color: #100D1D;">
+        <picture>
+          <source
+            media="(max-width: 1024px)"
+            srcset="../../assets/images/img_membership_benefits_visual_mo.jpg"
+          />
+          <img
+            src="../../assets/images/img_membership_benefits_visual_pc.jpg"
+            alt="멤버십 혜택 비주얼 이미지"
+            class="membership-benefits-visual__img"
+          />
+        </picture>
+        <div class="membership-benefits-visual__content">
+          <a href="#" class="btn btn--primary">내 등급 확인하기</a>
+          <div class="membership-benefits-visual__table">
+            <dl>
+              <dt>등급 쿠폰</dt>
+              <dd>최대 20%</dd>
+            </dl>
+            <dl>
+              <dt>구매 적립</dt>
+              <dd>최대 2.5%</dd>
+            </dl>
+            <dl>
+              <dt>사이즈 무료 교환</dt>
+              <dd>최대 월 2회</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+      
+      <section class="section brand-sub membenefits">
+        <nav class="prod-tabs" role="tablist" aria-label="상품리스트 탭">
+          <ul class="prod-tabs__list">
+            <li class="prod-tabs__item">
+              <button
+                type="button"
+                class="prod-tabs__btn is-active"
+                role="tab"
+                aria-selected="true"
+                aria-controls="section-tab01"
+                data-target="section-tab01"
+              >
+                등급별 혜택
+              </button>
+            </li>
+            <li class="prod-tabs__item">
+              <button
+                type="button"
+                class="prod-tabs__btn"
+                role="tab"
+                aria-selected="false"
+                aria-controls="section-tab02"
+                data-target="section-tab02"
+              >
+                멤버십 쿠폰
+              </button>
+            </li>
+            <li class="prod-tabs__item">
+              <button
+                type="button"
+                class="prod-tabs__btn"
+                role="tab"
+                aria-selected="false"
+                aria-controls="section-tab03"
+                data-target="section-tab03"
+              >
+                리뷰 포인트
+              </button>
+            </li>
+            <li class="prod-tabs__item">
+              <button
+                type="button"
+                class="prod-tabs__btn"
+                role="tab"
+                aria-selected="false"
+                aria-controls="section-tab04"
+                data-target="section-tab04"
+              >
+                결제 혜택
+              </button>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="section__inner">
+          <!-- 타이틀 -->
+          <div class="section__header section__header--dark">
+            <button type="button" class="btn-icon btn-icon--back" aria-label="뒤로가기">
+              <span class="btn-icon__icon"></span>
+            </button>
+            <!-- Brand name -->
+            <h2 class="section__title">멤버십 혜택</h2>
+            <div class="section__util">
+              <button type="button" class="btn-icon btn-icon--cart" aria-label="장바구니 보기">
+                <span class="btn-icon__icon"></span>
+              </button>
+            </div>
+          </div>
+      
+          <!-- 상품 리스트 -->
+          <!-- 상품 상세 하단 -->
+          <div class="membenefit__content">
+            <!-- Tab 1 -->
+            <section class="membenefit__benefit" id="section-tab01" aria-label="등급별 혜택">
+              <div class="membenefit__head">
+                <p class="membenefit__label">MEMBERSHIP LEVEL</p>
+                <h3 class="membenefit__title">나에게 맞는 혜택을<br class="is-mo"/> 한눈에</h3>
+                <p class="membenefit__desc">최근 6개월 구매 금액에 따라<br class="is-mo"/> 매월 1일 새로운 등급과 쿠폰을 드려요.</p>
+              </div>
+              <ul class="membenefit__level-guide">
+                <li class="membenefit__level-guide-box">
+                  <dl class="membenefit__level-guide-class">
+                    <dt>
+                      <img src="../../assets/images/icon_level_bronze.svg" alt="멤버십 등급 아이콘 : 브론즈">
+                    </dt>
+                    <dd>
+                      <strong>BRONZE</strong>
+                      <p>신규 가입 회원</p>
+                    </dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-coupon">
+                    <dt>매월 등급 쿠폰</dt>
+                    <dd>10%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-point">
+                    <dt>구매 적립</dt>
+                    <dd>1.3%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-exchange">
+                    <dt>사이즈 무료 교환</dt>
+                    <dd>-</dd>
+                  </dl>
+                </li>
+                <li class="membenefit__level-guide-box">
+                  <dl class="membenefit__level-guide-class">
+                    <dt>
+                      <img src="../../assets/images/icon_level_silver.svg" alt="멤버십 등급 아이콘 : 실버">
+                    </dt>
+                    <dd>
+                      <strong>SILVER</strong>
+                      <p>6만원 이상</p>
+                    </dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-coupon">
+                    <dt>매월 등급 쿠폰</dt>
+                    <dd>10%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-point">
+                    <dt>구매 적립</dt>
+                    <dd>1.5%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-exchange">
+                    <dt>사이즈 무료 교환</dt>
+                    <dd>-</dd>
+                  </dl>
+                </li>
+                <li class="membenefit__level-guide-box">
+                  <dl class="membenefit__level-guide-class">
+                    <dt>
+                      <img src="../../assets/images/icon_level_gold.svg" alt="멤버십 등급 아이콘 : 골드">
+                    </dt>
+                    <dd>
+                      <strong>GOLD</strong>
+                      <p>15만원 이상</p>
+                    </dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-coupon">
+                    <dt>매월 등급 쿠폰</dt>
+                    <dd>12%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-point">
+                    <dt>구매 적립</dt>
+                    <dd>2%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-exchange">
+                    <dt>사이즈 무료 교환</dt>
+                    <dd>-</dd>
+                  </dl>
+                </li>
+                <li class="membenefit__level-guide-box">
+                  <dl class="membenefit__level-guide-class">
+                    <dt>
+                      <img src="../../assets/images/icon_level_vip.svg" alt="멤버십 등급 아이콘 : VIP">
+                    </dt>
+                    <dd>
+                      <strong>VIP</strong>
+                      <p>30만원 이상</p>
+                    </dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-coupon">
+                    <dt>매월 등급 쿠폰</dt>
+                    <dd>15%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-point">
+                    <dt>구매 적립</dt>
+                    <dd>2.3%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-exchange">
+                    <dt>사이즈 무료 교환</dt>
+                    <dd>월 1회</dd>
+                  </dl>
+                </li>
+                <li class="membenefit__level-guide-box vvip">
+                  <dl class="membenefit__level-guide-class">
+                    <dt>
+                      <img src="../../assets/images/icon_level_vvip.svg" alt="멤버십 등급 아이콘 : VVIP">
+                    </dt>
+                    <dd>
+                      <strong class="red">VVIP</strong>
+                      <p>70만원 이상</p>
+                    </dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-coupon">
+                    <dt>매월 등급 쿠폰</dt>
+                    <dd class="red">20%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-point">
+                    <dt>구매 적립</dt>
+                    <dd class="red">2.5%</dd>
+                  </dl>
+                  <dl class="membenefit__level-guide-exchange">
+                    <dt>사이즈 무료 교환</dt>
+                    <dd>월 2회</dd>
+                  </dl>
+                </li>
+              </ul>
+              <div class="membenefit__level-summary">
+                <p>등급 쿠폰은 매월 1일 지급됩니다.</p>
+                <p>무료 교환은 사이즈 교환에 한해 적용됩니다.</p>
+              </div>
+            </section>
+            <!-- //Tab 1 -->
+            <!-- Tab 2 -->
+            <section class="membenefit__coupon" id="section-tab02" aria-label="멤버십 쿠폰">
+              <div class="membenefit__head">
+                <p class="membenefit__label">MEMBERSHIP COUPON</p>
+                <h3 class="membenefit__title">처음부터 생일까지,<br class="is-mo"/> 놓칠 수 없는 혜택</h3>
+                <p class="membenefit__desc">필요한 순간마다 꺼내 쓰는 멤버십 쿠폰</p>
+              </div>
+              <ul class="membenefit__coupon-guide">
+                <li class="membenefit__coupon-guide-box">
+                  <div class="membenefit__coupon-guide-head">
+                    <p class="membenefit__coupon-guide-label">APP FIRST LOGIN</p>
+                    <h4 class="membenefit__coupon-guide-title">앱 첫 로그인</h4>
+                  </div>
+                  <div class="membenefit__coupon-guide-body">
+                    <div class="membenefit__coupon-guide-item">
+                      <p class="membenefit__coupon-guide-value">3%</p>
+                      <p class="membenefit__coupon-guide-condition">중복 할인 쿠폰 · 최초 1회</p>
+                    </div>
+                  </div>
+                  <p class="membenefit__coupon-guide-summary">
+                    앱 첫 로그인만 하면 받을 수 있어요.<br/>
+                    마이페이지 > 쿠폰북에서 확인하세요.
+                  </p>
+                  <button type="button" class="btn btn--primary btn--lg">앱 다운로드</button>
+                </li>
+                <li class="membenefit__coupon-guide-box">
+                  <div class="membenefit__coupon-guide-head">
+                    <p class="membenefit__coupon-guide-label">WELCOME GIFT</p>
+                    <h4 class="membenefit__coupon-guide-title">첫 구매 감사</h4>
+                  </div>
+                  <div class="membenefit__coupon-guide-body">
+                    <div class="membenefit__coupon-guide-item">
+                      <p class="membenefit__coupon-guide-value">5,000원</p>
+                      <p class="membenefit__coupon-guide-condition">3만원 이상 구매 시</p>
+                    </div>
+                    <div class="membenefit__coupon-guide-item">
+                      <p class="membenefit__coupon-guide-value">10,000원</p>
+                      <p class="membenefit__coupon-guide-condition">7만원 이상 구매 시</p>
+                    </div>
+                  </div>
+                  <p class="membenefit__coupon-guide-desc">첫 쇼핑을 위한 두 가지 할인 쿠폰</p>
+                </li>
+                <li class="membenefit__coupon-guide-box">
+                  <div class="membenefit__coupon-guide-head">
+                    <p class="membenefit__coupon-guide-label">HAPPY BIRTHDAY</p>
+                    <h4 class="membenefit__coupon-guide-title">생일 축하</h4>
+                  </div>
+                  <div class="membenefit__coupon-guide-body">
+                    <div class="membenefit__coupon-guide-item">
+                      <p class="membenefit__coupon-guide-value">10,000원</p>
+                      <p class="membenefit__coupon-guide-condition">본인 생일 · 5만원 이상 구매 시</p>
+                    </div>
+                    <div class="membenefit__coupon-guide-item">
+                      <p class="membenefit__coupon-guide-value">5,000원</p>
+                      <p class="membenefit__coupon-guide-condition">본인 생일 · 3만원 이상 구매 시</p>
+                    </div>
+                  </div>
+                  <p class="membenefit__coupon-guide-desc">자녀 생일 쿠폰은 13세까지 발급됩니다.</p>
+                </li>
+              </ul>
+            </section>
+            <!-- //Tab 2 -->
+            <!-- Tab 3 -->
+            <section class="membenefit__review" id="section-tab03" aria-label="리뷰 포인트">
+              <div class="membenefit__head">
+                <p class="membenefit__label">REVIEW REWARD</p>
+                <h3 class="membenefit__title">신어본 경험이<br class="is-mo"/> 포인트가 되는 순간</h3>
+                <p class="membenefit__desc">리뷰를 남기면 최대 1,500P를 드려요.</p>
+              </div>
+              <ul class="membenefit__review-guide">
+                <li class="membenefit__review-guide-box best">
+                  <p class="membenefit__review-guide-title">착용·착화 리뷰</p>
+                  <h4 class="membenefit__review-guide-desc">착용 사진과 함께 작성</h4>
+                  <h4 class="membenefit__review-guide-point"><span>1,500</span>P</h4>
+                </li>
+                <li class="membenefit__review-guide-box">
+                  <p class="membenefit__review-guide-title">미착용·미착화 리뷰</p>
+                  <h4 class="membenefit__review-guide-desc">상품 사진과 함께 작성</h4>
+                  <h4 class="membenefit__review-guide-point"><span>1,000</span>P</h4>
+                </li>
+                <li class="membenefit__review-guide-box">
+                  <p class="membenefit__review-guide-title">텍스트 리뷰</p>
+                  <h4 class="membenefit__review-guide-desc">글로 전하는 구매 후기</h4>
+                  <h4 class="membenefit__review-guide-point"><span>500</span>P</h4>
+                </li>
+            </section>
+            <!-- //Tab 3 -->
+            <!-- Tab 4 -->
+            <section class="membenefit__payment" id="section-tab04" aria-label="결제 혜택">
+              <div class="membenefit__head">
+                <p class="membenefit__label">PAYMENT BENEFITS</p>
+                <h3 class="membenefit__title">결제하는 순간까지 가볍게</h3>
+                <p class="membenefit__desc">슈마커 PAY 적립부터 카드 무이자 할부까지 챙겨보세요.</p>
+              </div>
+              <ul class="membenefit__payment-guide">
+                <li class="membenefit__payment-guide-card">
+                  <a href="#" class="membenefit__payment-guide-card-link">
+                    <div class="membenefit__payment-guide-card-head">
+                      <h4 class="membenefit__payment-guide-card-title">슈마커 PAY</h4>
+                      <p href="#" class="membenefit__payment-guide-card-href">
+                        자세히 보기 <span aria-hidden="true">→</span>
+                      </p>
+                    </div>
+                    <p class="membenefit__payment-guide-card-value">1,000P</p>
+                    <p class="membenefit__payment-guide-card-desc">구매 확정 시 적립</p>
+                  </a>
+                </li>
+                <li class="membenefit__payment-guide-card">
+                  <a href="#" class="membenefit__payment-guide-card-link">
+                    <div class="membenefit__payment-guide-card-head">
+                      <h4 class="membenefit__payment-guide-card-title">무이자 할부</h4>
+                      <p href="#" class="membenefit__payment-guide-card-href">
+                        자세히 보기 <span aria-hidden="true">→</span>
+                      </p>
+                    </div>
+                    <p class="membenefit__payment-guide-card-value">최대 12개월</p>
+                    <p class="membenefit__payment-guide-card-desc">카드사별 무이자 할부 안내</p>
+                  </a>
+                </li>
+              </ul>
+              <div class="membenefit__payment-notice">
+                <h4 class="membenefit__payment-notice-title">멤버십 이용 안내</h4>
+                <ul class="membenefit__payment-notice-list">
+                  <li>등급별 최근 6개월간 구매 금액을 기준으로 산정됩니다.</li>
+                  <li>등급별 쿠폰은 매월 1일 지급됩니다.</li>
+                  <li>앱 첫 로그인 쿠폰은 최초 1회 지급됩니다.</li>
+                  <li>자녀 생일 쿠폰은 13세까지 발급됩니다.</li>
+                </ul>
+              </div>
+            </section>
+            <!-- //Tab 4 -->
+            <div class="membenefit__regist">
+              <div class="membenefit__regist-box">
+                <div class="membenefit__regist-head">
+                  <h4 class="membenefit__regist-title">지금, 슈마커의 멤버가 되어보세요.</h4>
+                  <p class="membenefit__regist-desc">가입하고 나에게 맞는 혜택을 만나보세요.</p>
+                </div>
+                <a href="#" class="btn btn--primary">멤버십 가입하고 혜택 받기</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floting -->
+    <div class="floating-btns">
+      <div class="ai-chat">
+        <a href="#" class="ai-chat__trigger" aria-label="AI 챗봇 열기">
+          <span class="ai-chat__icon-wrap" aria-hidden="true">
+            <img src="../../assets/images/icon_ai_chat_v2.png" alt="">
+          </span>
+          <div class="ai-chat__label">
+            <div class="">
+              <span>AI 스마트검색</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <a href="javascript:void(0);" id="goTop" title="상단으로 이동">
+        <span class="blind">상단으로 이동</span>
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer"></footer>
+
+  </div>
+
+  <!-- Script for loading header and footer (퍼블용) -->
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      try {
+        await Promise.all(
+          ["header", "footer"].map(async id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+            const file = el.dataset.file || `${id}.html`;
+            const res = await fetch(`../include/${file}`);
+            if (!res.ok) {
+              throw new Error(`${file} 로드 실패`);
+            }
+            el.innerHTML = await res.text();
+          })
+        );
+      } catch (error) {
+        console.error(error);
+      }
+    });
+  </script>
+  <!-- Scripts  -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/swiper-bundle.min.js"></script>
+  <script src="../../assets/js/ui.js"></script>
+  <!-- Script for loading header and footer (퍼블용) -->
+  <script>
+    window.addEventListener('load', function () {
+      
+    });
+  </script>
+</body>
+</html>

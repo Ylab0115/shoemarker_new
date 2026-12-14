@@ -4647,9 +4647,19 @@
       <div class="ai-chat">
         <a href="#" class="ai-chat__trigger" aria-label="AI 챗봇 열기">
           <span class="ai-chat__icon-wrap" aria-hidden="true">
-            <img src="../../assets/images/icon_ai_chat_dark.svg" alt="">
+            <img src="../../assets/images/icon_ai_chat_v2.png" alt="">
           </span>
-          <span class="ai-chat__label">AI 스마트검색</span>
+          <div class="ai-chat__label js-aichat-swiper">
+            <div class="swiper-wrapper">
+              <span class="swiper-slide">러닝 입문자에게 좋은 신발 추천해줘</span>
+              <span class="swiper-slide">쿠션감 좋은 운동화 추천해줘</span>
+              <span class="swiper-slide">가벼운 운동화 찾아줘</span>
+              <span class="swiper-slide">10만원 이하의 가성비 좋은 운동화 있어?</span>
+            </div>
+          </div>
+          <span class="ai-chat__arrow-wrap" aria-hidden="true">
+            <img src="../../assets/images/icon_ai_chat_v2_go.png" alt="">
+          </span>
         </a>
       </div>
       <a href="javascript:void(0);" id="goTop" title="상단으로 이동">
@@ -5351,6 +5361,21 @@
               clickable: true,
             },
           });
+        });
+      }
+
+      // ai chat 리스트 스와이프
+      const aichatEl = document.querySelector('.js-aichat-swiper');
+      if (aichatEl) {
+        new Swiper(aichatEl, {
+          direction: 'vertical',
+          slidesPerView: 1,
+          loop: true,
+          speed: 450,
+          autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+          },
         });
       }
     });
