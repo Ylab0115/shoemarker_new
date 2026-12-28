@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <title>슈마커</title>
+
+  <!-- Library -->
+  <link rel="stylesheet" href="../../assets/css/swiper-bundle.min.css">
+  
+  <link rel="stylesheet" href="../../assets/css/style.min.css">
+  <!-- Style Add -->
+  <link rel="stylesheet" href="../../assets/css/style-add.css">
+</head>
+<body>
+  <div id="wrap">
+
+    <!-- Content -->
+    <main class="container page-systemcheck">
+      <section class="section">
+        <div class="section__inner">
+          <!-- systemcheck -->
+          <div class="systemcheck">
+            <div class="systemcheck__content">
+              <img class="systemcheck__logo" src="../../assets/images/logo_shoemarker.svg" alt="SHOEMARKER">
+              <div class="systemcheck__message">
+                보다 안정적인 서비스 제공을 위해 <br>
+                <strong>시스템 점검을 진행하고 있습니다.</strong>
+              </div>
+              <div class="systemcheck__day">
+                <p class="systemcheck__day-title">서버점검일시</p>
+                <p class="systemcheck__day-period">12월 30일(수) 04:00 ~<br class="is-mo"/> 12월 30일(수) 08:00<span class="is-mo"> ~</span></p>
+                <p class="systemcheck__day-notice">*작업시간은 점검 내용에 따라 변경될 수 있습니다.</p>
+              </div>
+              <p class="systemcheck__notice">
+                점검 중에는 홈페이지 이용이 일시 제한되오니 많은 양해 부탁드립니다.
+              </p>
+            </div>
+          </div>
+          <!-- //systemcheck -->           
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <!-- Script for loading header and footer (퍼블용) -->
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      try {
+        await Promise.all(
+          ["header", "footer"].map(async id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+            const file = el.dataset.file || `${id}.html`;
+            const res = await fetch(`../include/${file}`);
+            if (!res.ok) {
+              throw new Error(`${file} 로드 실패`);
+            }
+            el.innerHTML = await res.text();
+          })
+        );
+      } catch (error) {
+        console.error(error);
+      }
+    });
+  </script>
+  <!-- Scripts  -->
+  <script src="../../assets/js/jquery-3.7.1.min.js"></script>
+  <script src="../../assets/js/swiper-bundle.min.js"></script>
+  <script src="../../assets/js/ui.js"></script>
+  <!-- Script for loading header and footer (퍼블용) -->
+  <script>
+    window.addEventListener('load', function () {
+      
+    });
+  </script>
+</body>
+</html>
